@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Desktop\\application\\Week4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|c:\\users\\dell\\desktop\\application\\week4\\week4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|solutionrelative:week4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|c:\\users\\dell\\desktop\\application\\week4\\week4\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|solutionrelative:week4\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|c:\\users\\dell\\desktop\\application\\week4\\week4\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|solutionrelative:week4\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|c:\\users\\dell\\desktop\\application\\week4\\week4\\parameterdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|solutionrelative:week4\\parameterdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|c:\\users\\dell\\desktop\\application\\week4\\week4\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|solutionrelative:week4\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|c:\\users\\dell\\desktop\\application\\week4\\week4\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|solutionrelative:week4\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|c:\\users\\dell\\desktop\\application\\week4\\week4\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A09B5F-91F2-4359-8922-68096F49F11F}|Week4\\Week4.csproj|solutionrelative:week4\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\Calculation.cs",
+              "RelativeDocumentMoniker": "Week4\\Calculation.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\Calculation.cs",
+              "RelativeToolTip": "Week4\\Calculation.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:32:54.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "module.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\module.cs",
+              "RelativeDocumentMoniker": "Week4\\module.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\module.cs",
+              "RelativeToolTip": "Week4\\module.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T13:57:07.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\Program.cs",
+              "RelativeDocumentMoniker": "Week4\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\Program.cs",
+              "RelativeToolTip": "Week4\\Program.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAIwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:00:48.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "player.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\player.cs",
+              "RelativeDocumentMoniker": "Week4\\player.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\player.cs",
+              "RelativeToolTip": "Week4\\player.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T13:39:27.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ParameterDemo.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\ParameterDemo.cs",
+              "RelativeDocumentMoniker": "Week4\\ParameterDemo.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\ParameterDemo.cs",
+              "RelativeToolTip": "Week4\\ParameterDemo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:59:29.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\Calculator.cs",
+              "RelativeDocumentMoniker": "Week4\\Calculator.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\Calculator.cs",
+              "RelativeToolTip": "Week4\\Calculator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:14:21.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\Student.cs",
+              "RelativeDocumentMoniker": "Week4\\Student.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\application\\Week4\\Week4\\Student.cs",
+              "RelativeToolTip": "Week4\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:03:43.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
